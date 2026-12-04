@@ -1,0 +1,503 @@
+{
+  "format": 1,
+  "groupe": "Anesthésie Saint Jean",
+  "version": "1.7",
+  "date": "03/12/2026",
+  "auteur": "Dr Nicolas BLONCOURT",
+  "note": "Version initiale (protocoles de l'extension v0.34)",
+  "chirurgies": [
+    {
+      "groupe": "Orthopédie — membre supérieur",
+      "items": [
+        {
+          "id": "epaule",
+          "label": "Épaule (coiffe, Latarjet, prothèse)",
+          "palier": "fort",
+          "oxyJours": 4,
+          "nefJours": 4,
+          "alr": true,
+          "glace": true
+        },
+        {
+          "id": "main_simple",
+          "label": "Canal carpien, doigts, geste simple de la main",
+          "palier": "faible"
+        },
+        {
+          "id": "poignet_osteo",
+          "label": "Ostéosynthèse du poignet ou du radius, arthrolyse",
+          "palier": "modere",
+          "alr": true,
+          "glace": true
+        }
+      ]
+    },
+    {
+      "groupe": "Orthopédie — membre inférieur",
+      "items": [
+        {
+          "id": "avant_pied",
+          "label": "Avant-pied (hallux valgus, percutané)",
+          "palier": "fort",
+          "oxyJours": 3,
+          "nefJours": 3,
+          "alr": true,
+          "glace": true
+        },
+        {
+          "id": "cheville",
+          "label": "Cheville (ostéosynthèse, ligamentoplastie)",
+          "palier": "fort",
+          "oxyJours": 3,
+          "nefJours": 3,
+          "alr": true,
+          "glace": true
+        },
+        {
+          "id": "arthroscopie_genou",
+          "label": "Arthroscopie simple du genou",
+          "palier": "modere",
+          "socleJours": 3,
+          "glace": true
+        },
+        {
+          "id": "lca",
+          "label": "Ligamentoplastie du LCA",
+          "palier": "fort",
+          "oxyJours": 3,
+          "nefJours": 3,
+          "alr": true,
+          "glace": true
+        },
+        {
+          "id": "ptg",
+          "label": "Prothèse totale de genou",
+          "palier": "fort",
+          "oxyJours": 4,
+          "nefJours": 4,
+          "alr": true,
+          "glace": true,
+          "alerte": "PTG : AINS selon l'âge et la fonction rénale ; Izalgi ou tramadol utiles avant les séances de rééducation."
+        },
+        {
+          "id": "pth",
+          "label": "Prothèse totale de hanche",
+          "palier": "modere",
+          "glace": false
+        }
+      ]
+    },
+    {
+      "groupe": "Rachis",
+      "items": [
+        {
+          "id": "arthrodese",
+          "label": "Arthrodèse ouverte (sortie)",
+          "palier": "fort",
+          "secours": "modere",
+          "paraFixe": 7,
+          "ainsJours": 5,
+          "nefSiBesoin": 5,
+          "myorel": true,
+          "myorelJours": 7
+        },
+        {
+          "id": "discectomie",
+          "label": "Rachis endoscopique",
+          "palier": "modere",
+          "paraFixe": 7,
+          "ainsJours": 5,
+          "sansNefopam": true,
+          "myorel": true,
+          "myorelJours": 7
+        }
+      ]
+    },
+    {
+      "groupe": "Chirurgie digestive",
+      "items": [
+        {
+          "id": "laparotomie",
+          "label": "Laparotomie (sortie)",
+          "palier": "fort",
+          "ains": "chirurgien",
+          "nefForce": true,
+          "nefJours": 5,
+          "secours": "modere"
+        },
+        {
+          "id": "coelio",
+          "label": "Cœlioscopie (cholécystectomie, appendicectomie, hernie)",
+          "palier": "modere"
+        },
+        {
+          "id": "colectomie_coelio",
+          "label": "Colectomie par cœlioscopie",
+          "palier": "modere",
+          "ains": "chirurgien"
+        },
+        {
+          "id": "hemorroides",
+          "label": "Hémorroïdectomie",
+          "palier": "fort",
+          "nefForce": true,
+          "nefJours": 5,
+          "oxyJours": 4,
+          "laxatifSystematique": true
+        },
+        {
+          "id": "fistule",
+          "label": "Fistule anale",
+          "palier": "modere"
+        }
+      ]
+    },
+    {
+      "groupe": "Endoscopies digestives",
+      "items": [
+        {
+          "id": "endo_simple",
+          "label": "Gastroscopie, coloscopie",
+          "palier": "faible",
+          "ainsFaible": false,
+          "sansOpioide": true
+        },
+        {
+          "id": "endo_interv",
+          "label": "Mucosectomie, dissection sous-muqueuse, CPRE",
+          "palier": "faible",
+          "ains": "chirurgien",
+          "sansOpioide": true,
+          "nefFaible": true,
+          "alerte": "Endoscopie : pas d'opioïde ; une douleur intense doit faire évoquer une complication (perforation, pancréatite)."
+        }
+      ]
+    },
+    {
+      "groupe": "Maxillo-facial",
+      "items": [
+        {
+          "id": "osteotomie_mf",
+          "label": "Ostéotomies (Le Fort I, sagittale mandibulaire)",
+          "palier": "modere",
+          "glace": true
+        },
+        {
+          "id": "fracture_mf",
+          "label": "Fractures (mandibule, zygoma)",
+          "palier": "modere",
+          "glace": true
+        }
+      ]
+    },
+    {
+      "groupe": "Ophtalmologie",
+      "items": [
+        {
+          "id": "cataracte",
+          "label": "Cataracte, injection intravitréenne",
+          "palier": "faible",
+          "ainsFaible": false,
+          "ophtalmo": true
+        },
+        {
+          "id": "vitrectomie",
+          "label": "Vitrectomie, décollement de rétine",
+          "palier": "modere",
+          "ophtalmo": true
+        },
+        {
+          "id": "strabisme",
+          "label": "Strabisme",
+          "palier": "modere",
+          "ophtalmo": true,
+          "sansTramadol": true
+        },
+        {
+          "id": "enucleation",
+          "label": "Énucléation, éviscération",
+          "palier": "fort",
+          "ophtalmo": true,
+          "oxyJours": 3
+        }
+      ]
+    },
+    {
+      "groupe": "Chirurgie dentaire",
+      "items": [
+        {
+          "id": "dentaire_simple",
+          "label": "Soins, extractions simples",
+          "palier": "faible"
+        },
+        {
+          "id": "dents_sagesse",
+          "label": "Dents de sagesse incluses",
+          "palier": "modere",
+          "fixeJours": 4,
+          "ainsJours": 4,
+          "glace": true,
+          "alerte": "Dents de sagesse : pic douloureux à J1–J3, garder les horaires fixes."
+        }
+      ]
+    },
+    {
+      "groupe": "Chirurgie plastique",
+      "items": [
+        {
+          "id": "abdominoplastie",
+          "label": "Abdominoplastie",
+          "palier": "fort",
+          "ains": "chirurgien",
+          "oxyJours": 3,
+          "nefJours": 3
+        },
+        {
+          "id": "protheses_retro",
+          "label": "Prothèses mammaires rétropectorales",
+          "palier": "fort",
+          "ains": "chirurgien",
+          "oxyJours": 3,
+          "nefJours": 3
+        },
+        {
+          "id": "protheses_pre",
+          "label": "Prothèses prépectorales, réduction mammaire",
+          "palier": "modere",
+          "ains": "chirurgien"
+        },
+        {
+          "id": "liposuccion",
+          "label": "Liposuccion",
+          "palier": "modere"
+        },
+        {
+          "id": "plastique_face",
+          "label": "Rhinoplastie, blépharoplastie, lifting",
+          "palier": "faible",
+          "ains": "chirurgien",
+          "nefFaible": true
+        }
+      ]
+    }
+  ],
+  "detection": [
+    [
+      "enucleation",
+      "enucleation|evisceration"
+    ],
+    [
+      "vitrectomie",
+      "vitrectomie|decollement de (la )?retine|indentation|membrane epiretinienne|trou maculaire"
+    ],
+    [
+      "strabisme",
+      "strabisme"
+    ],
+    [
+      "cataracte",
+      "cataracte|phaco|\\bivt\\b|intra-?vitreen"
+    ],
+    [
+      "endo_interv",
+      "mucosectomie|dissection sous[- ]muqueuse|\\besd\\b|\\bemr\\b|\\bcpre\\b|\\bercp\\b|sphincterotomie endoscopique|prothese (biliaire|colique|oesophagienne|duodenale)"
+    ],
+    [
+      "endo_simple",
+      "gastroscopie|coloscopie|\\bfogd\\b|\\bvogd\\b|echo-?endoscopie|rectoscopie|endoscopie (haute|basse|digestive)|polypectomie"
+    ],
+    [
+      "arthrodese",
+      "arthrodese|\\btlif\\b|\\bplif\\b|\\balif\\b|\\bxlif\\b|\\bolif\\b|scoliose|osteosynthese (lombaire|rachid|vertebr)"
+    ],
+    [
+      "discectomie",
+      "discectomie|hernie discale|endoscopi\\w* (rachid|lombaire|discale|du rachis)|laminectomie|recalibrage|canal (lombaire )?etroit|foraminotomie|cervicotomie.*disc"
+    ],
+    [
+      "epaule",
+      "epaule|coiffe|latarjet|acromioplastie|rotateurs|bankart|acromio|sus-?epineux|prothese.*humer"
+    ],
+    [
+      "ptg",
+      "prothese (totale |unicompartimentale |uni )?(du |de |de la )?genou|\\bptg\\b|\\bpug\\b|arthroplastie.*genou"
+    ],
+    [
+      "pth",
+      "prothese (totale )?(de |de la )?hanche|\\bpth\\b|arthroplastie.*hanche|cupule|tige femorale"
+    ],
+    [
+      "lca",
+      "\\blca\\b|ligament(oplastie)? (du )?croise|\\bdt4\\b|kenneth|\\bdidt\\b|\\bkj\\b|ligamentoplastie.*genou"
+    ],
+    [
+      "arthroscopie_genou",
+      "arthroscopie.*genou|genou.*arthroscopie|menisc|meniscectomie|meniscale"
+    ],
+    [
+      "avant_pied",
+      "hallux|avant[- ]?pied|griffes? d'orteils?|orteils? en griffe|metatars|scarf|akin|chevron|quintus|percutanee? (du )?pied|morton"
+    ],
+    [
+      "cheville",
+      "cheville|malleol|achille|astragale|talus|calcaneum|arriere[- ]pied|syndesmose"
+    ],
+    [
+      "main_simple",
+      "canal carpien|ressaut|dupuytren|kyste (synovial|arthro)|de quervain|tenolyse|neurolyse|cubital"
+    ],
+    [
+      "poignet_osteo",
+      "radius|poignet|pouteau|scaphoide|arthrolyse|rhizarthrose|trapezectomie|metacarp|osteosynthese.*(main|doigt)"
+    ],
+    [
+      "hemorroides",
+      "hemorroid|milligan|\\blongo\\b|\\bthd\\b"
+    ],
+    [
+      "fistule",
+      "fistule (anale|anus|peri-?anale)|fissure anale|abces (de la )?marge|sinus pilonidal|kyste pilonidal|sphincterotomie"
+    ],
+    [
+      "laparotomie",
+      "laparotomie|gastrectomie|hepatectomie|duodeno-?pancreat|whipple|eventration|amputation (abdomino|du rectum)"
+    ],
+    [
+      "colectomie_coelio",
+      "colectomie|sigmoidectomie|hemicolectomie|resection (colique|recto|du rectum|sigmo)"
+    ],
+    [
+      "coelio",
+      "cholecystectomie|appendicectomie|hernie|\\btapp\\b|\\btep\\b|lichtenstein|fundoplicature|nissen|sleeve|bypass|gastroplastie|coelioscopi"
+    ],
+    [
+      "osteotomie_mf",
+      "le ?fort|osteotomie.*(mandib|maxill|sagittale)|bimaxillaire|genioplastie|orthognath|\\bobsm\\b"
+    ],
+    [
+      "fracture_mf",
+      "fracture.*(mandib|zygom|malaire|orbit|os propres|nez|nasal)|reduction.*(mandib|zygom)"
+    ],
+    [
+      "dents_sagesse",
+      "dents? de sagesse|(troisiemes?|3e|3emes?) molaires?|\\bdds\\b|germectomie|incluses?"
+    ],
+    [
+      "dentaire_simple",
+      "extractions? dentaires?|avulsions? dentaires?|extraction (de |d')?(dents?|molaires?|incisives?|canines?|premolaires?)|implants? dentaires?|soins dentaires|kyste (dentaire|maxillaire)"
+    ],
+    [
+      "abdominoplastie",
+      "abdominoplastie|dermolipectomie"
+    ],
+    [
+      "protheses_retro",
+      "(protheses?|augmentation) mammaires?.*(retro|sous[- ]?pectoral|dual)"
+    ],
+    [
+      "protheses_pre",
+      "protheses? mammaires?|implants? mammaires?|augmentation mammaire|reduction mammaire|plastie mammaire|mastopexie"
+    ],
+    [
+      "liposuccion",
+      "liposuccion|lipoaspiration|lipofilling"
+    ],
+    [
+      "plastique_face",
+      "rhinoplastie|septoplastie|blepharoplastie|lifting|otoplastie|lipome|naevus"
+    ]
+  ],
+  "prescripteurs": [
+    {
+      "id": "bloncourt",
+      "session": [
+        "NICOLAS BLONCOURT"
+      ],
+      "nom": "Dr Nicolas BLONCOURT",
+      "fond": "fond-ordonnance.png",
+      "entete": "entete-ordonnance.png",
+      "signature": "signature.svg",
+      "ville": "Saint-Jean-de-Védas"
+    },
+    {
+      "id": "nouri",
+      "session": [
+        "JIBRIL NOURI"
+      ],
+      "nom": "Dr Jibril NOURI",
+      "fond": "fond-nouri.png",
+      "entete": "entete-nouri.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "aubertin",
+      "session": [
+        "ROMAIN AUBERTIN"
+      ],
+      "nom": "Dr Romain AUBERTIN",
+      "fond": "fond-aubertin.png",
+      "entete": "entete-aubertin.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "bouic",
+      "session": [
+        "NICOLAS BOUIC"
+      ],
+      "nom": "Dr Nicolas BOUIC",
+      "fond": "fond-bouic.png",
+      "entete": "entete-bouic.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "peccoux",
+      "session": [
+        "CHRISTOPHE PECCOUX"
+      ],
+      "nom": "Dr Christophe PECCOUX",
+      "fond": "fond-peccoux.png",
+      "entete": "entete-peccoux.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "carbonnel",
+      "session": [
+        "MATTHIEU CARBONNEL"
+      ],
+      "nom": "Dr Matthieu CARBONNEL",
+      "fond": "fond-carbonnel.png",
+      "entete": "entete-carbonnel.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "bonnal",
+      "session": [
+        "AURELIEN BONNAL"
+      ],
+      "nom": "Dr Aurelien BONNAL",
+      "fond": "fond-bonnal.png",
+      "entete": "entete-bonnal.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "pillant",
+      "session": [
+        "THOMAS PILLANT"
+      ],
+      "nom": "Dr Thomas PILLANT",
+      "fond": "fond-pillant.png",
+      "entete": "entete-pillant.png",
+      "ville": "Montpellier"
+    },
+    {
+      "id": "gourari",
+      "session": [
+        "ANNE GOURARI"
+      ],
+      "nom": "Dr Anne GOURARI",
+      "fond": "fond-gourari.png",
+      "entete": "entete-gourari.png",
+      "ville": "Montpellier"
+    }
+  ]
+}
