@@ -1,10 +1,10 @@
 {
   "format": 1,
   "groupe": "Anesthésie Saint Jean",
-  "version": "1.7",
-  "date": "03/12/2026",
+  "version": "1.8",
+  "date": "05/12/2026",
   "auteur": "Dr Nicolas BLONCOURT",
-  "note": "Version initiale (protocoles de l'extension v0.34)",
+  "note": "En-têtes dessinés par l'extension (RPPS, ADELI, titres)",
   "chirurgies": [
     {
       "groupe": "Orthopédie — membre supérieur",
@@ -414,8 +414,10 @@
         "NICOLAS BLONCOURT"
       ],
       "nom": "Dr Nicolas BLONCOURT",
-      "fond": "fond-ordonnance.png",
-      "entete": "entete-ordonnance.png",
+      "prenom": "Nicolas",
+      "nomFamille": "BLONCOURT",
+      "rpps": "10101731908",
+      "adeli": "341026342",
       "ville": "Saint-Jean-de-Védas"
     },
     {
@@ -424,8 +426,10 @@
         "JIBRIL NOURI"
       ],
       "nom": "Dr Jibril NOURI",
-      "fond": "fond-nouri.png",
-      "entete": "entete-nouri.png",
+      "prenom": "Jibril",
+      "nomFamille": "NOURI",
+      "rpps": "10100885994",
+      "adeli": "341709012",
       "ville": "Montpellier"
     },
     {
@@ -434,8 +438,10 @@
         "ROMAIN AUBERTIN"
       ],
       "nom": "Dr Romain AUBERTIN",
-      "fond": "fond-aubertin.png",
-      "entete": "entete-aubertin.png",
+      "prenom": "Romain",
+      "nomFamille": "AUBERTIN",
+      "rpps": "10100533842",
+      "adeli": "341707891",
       "ville": "Montpellier"
     },
     {
@@ -444,8 +450,10 @@
         "NICOLAS BOUIC"
       ],
       "nom": "Dr Nicolas BOUIC",
-      "fond": "fond-bouic.png",
-      "entete": "entete-bouic.png",
+      "prenom": "Nicolas",
+      "nomFamille": "BOUIC",
+      "rpps": "10100072361",
+      "adeli": "341703130",
       "ville": "Montpellier"
     },
     {
@@ -454,8 +462,10 @@
         "CHRISTOPHE PECCOUX"
       ],
       "nom": "Dr Christophe PECCOUX",
-      "fond": "fond-peccoux.png",
-      "entete": "entete-peccoux.png",
+      "prenom": "Christophe",
+      "nomFamille": "PECCOUX",
+      "rpps": "10003247508",
+      "adeli": "341703122",
       "ville": "Montpellier"
     },
     {
@@ -464,8 +474,10 @@
         "MATTHIEU CARBONNEL"
       ],
       "nom": "Dr Matthieu CARBONNEL",
-      "fond": "fond-carbonnel.png",
-      "entete": "entete-carbonnel.png",
+      "prenom": "Matthieu",
+      "nomFamille": "CARBONNEL",
+      "rpps": "10100275725",
+      "adeli": "341704047",
       "ville": "Montpellier"
     },
     {
@@ -474,8 +486,14 @@
         "AURELIEN BONNAL"
       ],
       "nom": "Dr Aurelien BONNAL",
-      "fond": "fond-bonnal.png",
-      "entete": "entete-bonnal.png",
+      "prenom": "Aurelien",
+      "nomFamille": "BONNAL",
+      "rpps": "10100118479",
+      "adeli": "341702447",
+      "titre": [
+        "Anesthésie Réanimation",
+        "Médecine Péri-opératoire"
+      ],
       "ville": "Montpellier"
     },
     {
@@ -484,8 +502,10 @@
         "THOMAS PILLANT"
       ],
       "nom": "Dr Thomas PILLANT",
-      "fond": "fond-pillant.png",
-      "entete": "entete-pillant.png",
+      "prenom": "Thomas",
+      "nomFamille": "PILLANT",
+      "rpps": "10100212116",
+      "adeli": "341701753",
       "ville": "Montpellier"
     },
     {
@@ -494,8 +514,14 @@
         "ANNE GOURARI"
       ],
       "nom": "Dr Anne GOURARI",
-      "fond": "fond-gourari.png",
-      "entete": "entete-gourari.png",
+      "prenom": "Anne",
+      "nomFamille": "GOURARI",
+      "rpps": "10100212330",
+      "adeli": "341745420",
+      "titre": [
+        "Anesthésie Réanimation",
+        "Médecine Péri-opératoire"
+      ],
       "ville": "Montpellier"
     }
   ]
